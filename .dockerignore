@@ -1,0 +1,7 @@
+.git
+.env
+.idea
+.phpunit.cache
+node_modules
+vendor
+storage/logs/*
